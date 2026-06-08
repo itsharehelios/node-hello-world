@@ -2,9 +2,9 @@ const http = require('http');
 
 const port = process.env.PORT || 3000;
 
-http.createServer(function(request, response) {
-  response.writeHead(200, {'Content-Type': 'text/plain'});
+http.createServer(function (request, response) {
+  response.writeHead(200, { 'Content-Type': 'text/plain' });
   response.end("Hello, World!\n");
-}).listen(port);
+}).listen(port, "0.0.0.0");
 
 console.log(`App is running... (port: ${port})`);
